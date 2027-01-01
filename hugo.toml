@@ -1,0 +1,8 @@
+baseURL="https://sahur-praktis.netlify.app/"
+title="Sahur Praktis — Menu Sahur & Buka Puasa Ramadan"
+languageCode="id-id"
+[params]
+description="Menu sahur cepat 15 menit: nasi goreng, mie, roti, dan lauk stok kulkas."
+accent="#15803d"
+[markup.goldmark.renderer]
+unsafe=true
